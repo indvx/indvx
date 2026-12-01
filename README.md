@@ -67,15 +67,9 @@ I'm a developer interested in building reliable backend services, full-stack app
 
 ## GitHub Activity
 
-<div align="center">
+[View my GitHub activity and contributions](https://github.com/indvx?tab=overview)
 
-[![Dilip's GitHub stats](https://github-readme-stats.vercel.app/api?username=indvx&show_icons=true&hide_border=true&rank_icon=github&cache_seconds=1800)](https://github.com/indvx)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=indvx&layout=compact&hide_border=true&cache_seconds=1800)](https://github.com/indvx)
-
-</div>
-
-*GitHub activity cards are provided by a third-party service and may occasionally be unavailable.*
+GitHub's contribution graph and recent public activity are available directly on my profile. (The stats cards previously embedded here depended on a third-party service that was not reliably serving images.)
 
 ## Connect
 
