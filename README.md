@@ -65,11 +65,6 @@ I'm a developer interested in building reliable backend services, full-stack app
 - **[Restaurant Management System](https://github.com/indvx/Restaurant-managament-system)** — An application for restaurant operations.
 - **[FastAPI gRPC Authentication](https://github.com/indvx/fast-api-gRpc-authentication)** — An authentication service using FastAPI and gRPC.
 
-## GitHub Activity
-
-[View my GitHub activity and contributions](https://github.com/indvx?tab=overview)
-
-GitHub's contribution graph and recent public activity are available directly on my profile. (The stats cards previously embedded here depended on a third-party service that was not reliably serving images.)
 
 ## Connect
 
