@@ -69,12 +69,13 @@ I'm a developer interested in building reliable backend services, full-stack app
 
 <div align="center">
 
-[![Dilip's GitHub stats](https://github-readme-stats.vercel.app/api?username=indvx&show_icons=true&hide_border=true&rank_icon=github)](https://github.com/indvx)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=indvx&layout=compact&hide_border=true)](https://github.com/indvx)
+[![Dilip's GitHub stats](https://github-readme-stats.vercel.app/api?username=indvx&show_icons=true&hide_border=true&rank_icon=github&cache_seconds=1800)](https://github.com/indvx)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=indvx&layout=compact&hide_border=true&cache_seconds=1800)](https://github.com/indvx)
 
 </div>
 
-*Stats are provided by a third-party service and may occasionally be unavailable.*
+*GitHub activity cards are provided by a third-party service and may occasionally be unavailable.*
 
 ## Connect
 
